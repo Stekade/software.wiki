@@ -11,6 +11,6 @@ Adobe Animate, Unity, Maya, Autodesk, and Powtoon were recognized as visionary l
 
 Cheetah 3D Animation and Animaker have been identified as innovators in the animation software space. 
 
-Lightwave 3D, Biteable, and Tumult Hype have been identified as emerging top [animation software](https://www.360quadrants.com/software/animation-software) companies space. 
+Lightwave 3D, Biteable, and Tumult Hype have been identified as emerging [top animation software](https://www.360quadrants.com/software/animation-software) companies space. 
 
 Harmony, Keyshot, Viddyoze, Greensock, and Pencil2D have been identified as dynamic differentiators in the animation software space. 
