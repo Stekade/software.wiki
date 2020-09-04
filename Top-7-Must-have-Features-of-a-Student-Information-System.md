@@ -17,7 +17,7 @@ This feature eliminates the manual admission procedure and offers process automa
 **Reports**
 It is of utmost importance for educational institutions to store up-to-date student and staff information and present whenever required, through dynamic dashboard reports on key performance indicators of students, faculty, staff, and the overall institution to make informed decisions. 
 
-**Library Management **
+**Library Management ** 
 This helps users with personalized search, classification, acquisition, exchange, and mobile access. It also allows users to check for borrowed books, put books on hold, request books, renew membership, and create required reports. 
 
 Using a student information system proves to be of immense help to educational institutions as it simplifies the process of student data management and admissions from end to end. 
