@@ -4,15 +4,15 @@ Recruiting Software is a subset of human resource management that helps companie
 
 The software comes with multiple features, out of which, cloud-based software is found to be more configurable as per the requirements of clients. The basic features of recruiting software are common for all types of buyers, but few features differ when the search is narrowed down to a specific buyer. 
 
-**Recruiting Software for Enterprise **
+**Recruiting Software for Enterprise**
 
 Enterprises usually have their own HRM system. They need huge amounts of collaboration when selecting any candidate for a vacancy that they may have. Therefore, the recruiting software for enterprises must be able to integrate with the existing systems of enterprises and offer features like candidate information sharing and feedback. The software widely used by enterprises provides integration with the company website so that job openings can be posted on the career page and employee referral programs and internal selection of candidates is also made possible. Few vendors offering [Best recruiting software](https://www.360quadrants.com/software/recruiting-software) for enterprise are Workday HCM, SmartRecruiters, Zoho Recruit, CATS, and Ceipal TalentHire.
 
-**Recruiting Software for SMB **
+**Recruiting Software for SMB**
 
 Small and medium businesses are not well-established and need a solution that can automate the recruitment process at an affordable cost. Such companies require a solution that can be easily integrated with existing data in order to boost efficiency. SMBs also look for software vendors that offer a free version with a limited number of features. However, companies upgrade the free version as they grow. Few vendors offering recruiting software for SMBs are Workable, PCRecruiter, iSmartRecruit, Oorwin, and Vincere. 
 
-**Recruiting Software for Agency **
+**Recruiting Software for Agency**
 
 Recruiting Software used by agencies have similar features to enterprise recruiting software. Since agencies work with various other enterprises as well as individuals, they need features like email integration, data management, drag & drop, advanced filters, and timesheets. Software with CRM integration is preferred among agencies. Few vendors offering recruiting software for agencies are Bullhorn, Jobsoid, Recruiterflow, LinkedIn, and Recooty. 
 
