@@ -16,7 +16,7 @@ Small and medium businesses are not well-established and need a solution that ca
 
 Recruiting Software used by agencies have similar features to enterprise recruiting software. Since agencies work with various other enterprises as well as individuals, they need features like email integration, data management, drag & drop, advanced filters, and timesheets. Software with CRM integration is preferred among agencies. Few vendors offering recruiting software for agencies are Bullhorn, Jobsoid, Recruiterflow, LinkedIn, and Recooty. 
 
-**List of Recruiting Software based on type of buyer **
+**List of Recruiting Software based on type of buyer**
 
 
 For making the best out of the software, it is important to select a software based on the type of buyer you are. The above list features a few [top
