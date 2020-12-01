@@ -1,5 +1,6 @@
-Market Overview
-E-commerce platforms help businesses in handling the online store processes, right from their inventory, to adding or eliminating products, to calculating taxes and fulfilling orders in the best possible way. The e-commerce platform market has an estimated value of around 5.6 billion U.S. dollars in 2020 and is estimated to grow to approximately 6.7 billion U.S. dollars by 2023. With the fast growth of e-commerce sales, international retail e-commerce sales are predicted to reach 6.6 trillion U.S. dollars by 2023.
+**Market Overview**
+
+[E-commerce platforms](https://www.360quadrants.com/software/e-commerce-platforms) help businesses in handling the online store processes, right from their inventory, to adding or eliminating products, to calculating taxes and fulfilling orders in the best possible way. The e-commerce platform market has an estimated value of around 5.6 billion U.S. dollars in 2020 and is estimated to grow to approximately 6.7 billion U.S. dollars by 2023. With the fast growth of e-commerce sales, international retail e-commerce sales are predicted to reach 6.6 trillion U.S. dollars by 2023.
 
 High spending capacity combined with an increase in spending on apparel is expected to upsurge the growth of the global eCommerce platform market over the next few years. Furthermore, the eCommerce industry has grown unusually well in the earlier years and is expected to witness exponential growth in the upcoming years.
 
@@ -9,7 +10,7 @@ The market is categorized in five major regions that include North America, Asia
 Based on type of platform, the market is classified into, commerce, order management, business intelligence, shipping and others, amongst which, commerce is accounted for the biggest market share in complete worldwide ecommerce platform market.
 
 Technology Overview
-best e-Commerce platforms also be termed as a shopping cart solution, shopping cart software, ecommerce website builder, online store builder or ecommerce platform and it caters a sole purpose that is to help businesses in selling their products online. Ecommerce platform comprises customizable site templates, a unified shopping cart, SEO, email marketing, inventory management and analytics.
+[Best e-Commerce platforms](https://www.360quadrants.com/software/e-commerce-platforms) also be termed as a shopping cart solution, shopping cart software, ecommerce website builder, online store builder or ecommerce platform and it caters a sole purpose that is to help businesses in selling their products online. Ecommerce platform comprises customizable site templates, a unified shopping cart, SEO, email marketing, inventory management and analytics.
 
  
 e-Commerce Platform: Drivers and Limitations
