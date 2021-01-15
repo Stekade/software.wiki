@@ -2,7 +2,7 @@ Presentation Software is a software installed on computers that enables uses to 
 
 The presentation software market is driven by various factors like an increase in the number of businesses and growing demand for presentations. There are few major opportunities in the market like the increasing number of startups and developments in the market research industry.
 Presentation Software Companies Quadrant Placement
-360Quadrants has evaluated 65 software vendors that offer {presentation software}(https://www.360quadrants.com/software/presentation-software), out of which the top 17 were positioned on a quadrant under visionary leaders, innovators, dynamic differentiators, and emerging companies.
+360Quadrants has evaluated 65 software vendors that offer [presentation software](https://www.360quadrants.com/software/presentation-software), out of which the top 17 were positioned on a quadrant under visionary leaders, innovators, dynamic differentiators, and emerging companies.
 Microsoft PowerPoint, Prezi, Google Slides, Quip, Keynote, Powtoon, Microsoft Sway, Zoho Show, and Visme have been identified as Visionary Leaders in the presentation software market.
 Promo and Zoho ShowTime have been recognized as the Innovators in the presentation software space.
 Zoom Player, Presenter, and VideoScribe have been positioned as the Emerging Companies in the presentation software space.
