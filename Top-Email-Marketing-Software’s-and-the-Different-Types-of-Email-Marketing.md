@@ -24,7 +24,7 @@ Email marketing platform is the act of sending messages to a group of people usi
 
 Other vendors of Email Marketing are Gist, SendPulse, Snovio, ShoutOut, Doppler, Mustache, Mailjet, Sendy, Close, Apptivo, Enabler, Litmus, Interseller, Twilio, Second Street, Moosend, OpenMoves, Pure360, Stampede, GMass, Elastic Email, Emma, Repro and SARE System.
 
-**###Types of Email Marketing**
+###**Types of Email Marketing**
 
 Transactional Email – The primary purpose of a transactional email is to alleviate, convey and confirm a commercial information usually activated on a customer’s action with a company. The transactional messages include purchase or order confirmation emails, order status emails, dropped basket messages, password reset emails reorder emails, and email receipts, etc.
 
