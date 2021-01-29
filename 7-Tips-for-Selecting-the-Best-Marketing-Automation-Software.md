@@ -1,6 +1,6 @@
 Marketing Automation Software is a highly advanced software that enables marketing teams to get leads and convert them through the sales funnel. The software also helps analyze buyer behavior, along with detailed data on how the marketing campaign is performing as well as its ROI. The marketing automation software helps in setting automatic workflows that save time and ensures that users engage the required channels. It also gathers all user-related information, converts it into valuable data, and helps design impactful marketing campaigns. Marketing automation software is capable of efficiently engaging users in real-time so that they can be added to the sales funnel. It leverages user data and enables personalized communication to build long-lasting customer relationships.
 
-**## Tips To Select Best Marketing Automation Software **
+##Tips To Select Best Marketing Automation Software
 
 Marketing automation software is available in different types and sizes, as every organization has different requirements. The software that is selected also needs to grow along with the organization, which is challenging. To select the [best marketing automation software](https://www.360quadrants.com/software/marketing-automation) platform for your organization, you need to consider several factors. Hence, having a checklist handy is always helpful. Given below is a quick checklist that you can go through for selecting the best platform for your organization. 
 
