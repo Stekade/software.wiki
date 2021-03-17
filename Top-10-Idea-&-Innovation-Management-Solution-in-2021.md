@@ -47,6 +47,8 @@ Idea management software offered by IdeaScale enables companies to optimize thei
 Crowdicity is an idea management software implemented by companies to utilize ideas shared by employees, clients, and shareholders for bringing innovative outcomes. The software is mainly used for employee engagement, collaboration, engaging customers, and innovation in investment. The company offers software to sectors such as consumer, financial, communication, construction, utilities, government, education, healthcare, and NGO.
 
 Read Unbiased Reviews of Idea & Innovation Management Software Vendors @ https://www.360quadrants.com/software/innovation-management-software/
+
+
 About 360Quadrants
 360Quadrants is the largest marketplace looking to disrupt USD 3.7 trillion of technology spend and is the only rating platform for vendors in the technology space. It provides users access to unbiased information that helps them make qualified business decisions. The platform facilitates deeper insights using direct engagement with 650+ industry experts and analysts and allows buyers to discuss their requirements with 7,500 vendors. Companies get to win ideal new customers, customize their quadrants, decide key parameters, and position themselves strategically in niche spaces to be consumed by giants and startups alike. Experts get to grow their brand and increase their thought leadership. The platform targets the building of a social network that links industry experts with companies worldwide. 
 360Quadrants will also be launching quadrants in fields such as Project Management Software, Knowledge Management Software, and Workflow Management Software.
