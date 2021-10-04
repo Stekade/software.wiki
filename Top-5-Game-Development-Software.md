@@ -1,7 +1,7 @@
 With the assistance of game development software, the developer need not worry about writing lengthy codes. All they need to do is to make the design and style the elements. Several frameworks were developed to make premade functions for popular games. For example, the character movements can be made using pre-developed codes, which might be attached to the component created by the designer. It is beneficial for the non-player background. 
 Today, there are varied graphic and program frameworks offered in the online game development software package. 
 
-The [Best Game Development Software]<https://www.360quadrants.com/software/game-development-software> helps in various ways such as easy graphic designing, background templates, gameplay for mechanics, assistance for longer codes, library features, and template-based RPG makers. The [Game Development Software]<https://www.360quadrants.com/software/game-development-software> market will grow up to USD 47.50 million throughout 2021-2025, at a growth momentum of 4.88% CAGR.
+The [Best Game Development Software](https://www.360quadrants.com/software/game-development-software) helps in various ways such as easy graphic designing, background templates, gameplay for mechanics, assistance for longer codes, library features, and template-based RPG makers. The [Game Development Software](https://www.360quadrants.com/software/game-development-software) market will grow up to USD 47.50 million throughout 2021-2025, at a growth momentum of 4.88% CAGR.
 
 ### List of top 5 game development software
 GDevelop
