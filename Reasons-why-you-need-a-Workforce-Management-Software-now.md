@@ -35,7 +35,7 @@ Smart information analysis of your employees’ work schedules will assist you i
 
 Data silos can be a nightmare for any business; whether it’s the delay of data transfer or simply an informational inconsistency, knowledge silos will gravely affect your business workings. To remain ahead of your competition with unobstructed workflow, you will have to bring all the knowledge to a single portal. With most companies shifting online in 2021, staying updated and connected across numerous divisions and stakeholders is very important. An integrated platform for your workers and vendors to access knowledge makes processes accessible for modifications without impacting anything else.
 
-**About 360Quadrants **
+**About 360Quadrants**
 
 360Quadrants is the largest marketplace looking to disrupt USD 3.7 trillion of technology spend and is the only rating platform for vendors in the technology space. The platform provides users access to unbiased information that helps them make qualified business decisions. The platform facilitates deeper insights using direct engagement with 650+ industry experts and analysts and allows buyers to discuss their requirements with 7,500 vendors. Companies get to win ideal new customers, customize their quadrants, decide key parameters, and position themselves strategically in niche spaces to be consumed by giants and startups alike. Experts get to grow their brand and increase their thought leadership. The platform targets the building of a social network that links industry experts with companies worldwide.
 360Quadrants will also be launching quadrants in fields like Employee Monitoring Software, Employee Scheduling Software, and Human Resource Software.
