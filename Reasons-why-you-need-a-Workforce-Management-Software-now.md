@@ -8,7 +8,7 @@ The software aims to achieve visibility into business metrics, like the fewest n
 •	Leave management: to manage paid time-off requests with visibility into the staffing and liability implications.
 •	Task and activity management: to deliver an additional elaborated read of labor management needs to assist with the subtle higher cognitive process needed for activity-based management.
 •	Time and attendance: to receive input from the various departments and apply rules against the reported times by the company’s needs.
-The (Workforce Management Software)[https://www.360quadrants.com/software/workforce-management] Market was valued at USD 7.03 billion in 2020 and is expected to achieve USD 9.93 billion by 2026, growing at a CAGR of 6.38% throughout 2021-2026
+The [Workforce Management Software](https://www.360quadrants.com/software/workforce-management) Market was valued at USD 7.03 billion in 2020 and is expected to achieve USD 9.93 billion by 2026, growing at a CAGR of 6.38% throughout 2021-2026
 
 Let’s have a look at what has fueled the need for Workforce Management Software in recent times:
 Change in the employment scenario
@@ -18,7 +18,7 @@ You must have heard the word ‘gig economy’. This new word has been around fo
 **Traditional work hours are not always followed**
 The classic nine to five duty period is slowly becoming redundant as individuals respond to work necessities outside the traditional window. Employees choose to attend to their work commitments past the set operating hours, even if they commute or take breaks. Millennials and younger individuals are upping the workforce demand flexibility in working hours with improved work-life balance. A 2019 report shows that half the surveyed corporations revealed that their remote employees are more productive than their in-house workers.
 
-Likewise, your mobile workforce will be more productive once they decide their working time at their discretion. For your business to thrive within the on-demand economy, you would like to trace the “actual hours worked” instead of simply setting the limit by your organization. The (Best workforce management software)[https://www.360quadrants.com/software/workforce-management] system will assist you in keeping track of your employees’ productive minutes.
+Likewise, your mobile workforce will be more productive once they decide their working time at their discretion. For your business to thrive within the on-demand economy, you would like to trace the “actual hours worked” instead of simply setting the limit by your organization. The [Best workforce management software](https://www.360quadrants.com/software/workforce-management) system will assist you in keeping track of your employees’ productive minutes.
 
 **Employees want self-service platforms**
 Another flexibility enabler, self-service portals, facilitates workers to arrange and manage their work schedules seamlessly, rather than doing in and out of work daily at a specific time, making it a lot more rigid. Employees want to adjust their work calendars at their convenience. Such self-service platforms let the staff select open shifts, manage availability, apply for leaves and redeem advantages, and much more by simply accessing their mobile application. This practicality not solely advantages workers. However, it helps their supervisors arrange their time a lot more strategically.
