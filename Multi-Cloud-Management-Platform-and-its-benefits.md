@@ -16,6 +16,8 @@ To enable enterprises to benefit from multi-cloud, <a href=https://www.360quadra
 Businesses can keep track of expenses and consumption using multi-cloud management systems, and some platforms even use sophisticated data analysis to optimize cost management.
 A multi-cloud management system keeps track of, secures, and optimizes the deployment of several clouds. Each public cloud vendor has its own set of tools for operating its cloud service, as well as its own APIs and service-level agreements (SLAs).
 The finest multi-cloud management platforms assist IT teams, in proactively dealing with possible security threats. The platform includes security monitoring and automation capabilities, as well as the ability to enforce security policies across platforms, making it easier to keep your environment secure.
+
+
 About 360Quadrants 
 <a href=https://www.360quadrants.com/>360Quadrants </a>is the largest marketplace looking to disrupt USD 3.7 trillion of technology spend and is the only rating platform for vendors in the technology space. The platform provides users access to unbiased information that helps them make qualified business decisions. The platform facilitates deeper insights using direct engagement with 650+ industry experts and analysts and allows buyers to discuss their requirements with 7,500 vendors. Companies get to win ideal new customers, customize their quadrants, decide key parameters, and position themselves strategically in niche spaces to be consumed by giants and startups alike. Experts get to grow their brand and increase their thought leadership. The platform targets the building of a social network that links industry experts with companies worldwide.
 
