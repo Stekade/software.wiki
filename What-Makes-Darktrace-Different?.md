@@ -26,6 +26,6 @@ Darktrace capabilities immediately rate, interpret, and report the full spectrum
 
 DarkTrace Autonomous Response uses the Enterprise Immune System throughout your network via DarkTrace Antigena. The Enterprise Immune System is a catch-all title that denotes the full scope and capability of a CyberAI platform, combining real-time threat detection, visualisation of activities and interventions, investigative capabilities, machine learning, and autonomous optimization controls. 
 
-Explore [Darktrace Pricing](https://www.360quadrants.com/software/cybersecurity-software/darktrace) . Find Darktrace features, pros, cons & user reviews. Get free demo.
+Explore [Darktrace Pricing](https://www.360quadrants.com/software/cybersecurity-software/darktrace). Find Darktrace features, pros, cons & user reviews. Get free demo.
 
 Author: I am an avid Cyber Security reader and loves to observe upcoming and established Cybersecurity software manufacturing companies. She is currently working with [360Quadrants](https://www.360quadrants.com/). Over 50,000 Companies, Both Big And Small, are Buying Software with 360Quadrants. They track over 15,000+ software across 1200 categories.
