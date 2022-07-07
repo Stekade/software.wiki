@@ -2,7 +2,7 @@ Cyber security is important as it safeguards data across categories against thef
 
 > > ### To meet threats posed to [United States’ cybersecurity](https://www.360quadrants.com/software/cybersecurity-software/government-and-public-sector-industry), the federal government continues to develop technological and policy capabilities for protecting domestic systems and infrastructure
 ***
-![](https://media-exp2.licdn.com/dms/image/D4D12AQH1KoZnPBpK4A/article-cover_image-shrink_600_2000/0/1657096703085?e=1662595200&v=beta&t=YqFMeAkazzUwCrX3tjDHJsi9FdkY8b0aQ0YZVZKuRfA)
+![](https://miro.medium.com/max/1400/1*5QrJ4DDldyqQ7kfN9eJzlQ.png)
 
 Federal agencies and others do act with urgency specially in times of war or domestic political uncertainty to adopt comprehensive cybersecurity strategies.  
 
